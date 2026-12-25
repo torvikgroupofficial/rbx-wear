@@ -1,0 +1,15 @@
+# Tells Netlify that this folder is the finished website: nothing has to be built
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/products.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
