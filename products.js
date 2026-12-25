@@ -1,8 +1,25 @@
 // The products in the store. The admin panel (admin folder) writes this file.
 window.RBX_DATA = {
- "stamp": "start",
- "next": 8,
+ "stamp": "my2z8t0chnec",
+ "next": 9,
  "items": [
+  {
+   "t": "tee",
+   "n": "asdfg",
+   "p": 1000,
+   "pics": [
+    "p-my2z88ehbgfrg.webp"
+   ],
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "colours": [],
+   "d": "",
+   "id": "asdfg-ug22",
+   "no": 8
+  },
   {
    "id": "nd-green",
    "no": 1,
