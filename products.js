@@ -1,24 +1,24 @@
 // The products in the store. The admin panel (admin folder) writes this file.
 window.RBX_DATA = {
- "stamp": "my2za90tru69",
+ "stamp": "my2zagc5cgu7",
  "next": 9,
  "items": [
   {
-   "id": "nd-green",
-   "no": 1,
-   "t": "tee",
-   "n": "No Days Off, green",
-   "p": 1299,
-   "pics": [
-    "nd-green"
-   ],
    "sizes": [
     "M",
     "L",
     "XL"
    ],
    "colours": [],
-   "d": "Black T-shirt with a small print on the chest and the crown print large on the back."
+   "d": "Black T-shirt with a small print on the chest and the crown print large on the back.",
+   "id": "nd-green",
+   "no": 1,
+   "t": "tee",
+   "n": "No Days Off, greens",
+   "p": 1299,
+   "pics": [
+    "nd-green"
+   ]
   },
   {
    "id": "jacket",
